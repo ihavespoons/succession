@@ -1,0 +1,33 @@
+# Go server
+server/server
+server/rim-succession-server
+server/testdata/
+*.exe
+
+# Server data directory
+data/
+
+# .NET / RimWorld mod build artifacts
+Assemblies/*.dll
+Assemblies/*.pdb
+Source/RimSuccession/bin/
+Source/RimSuccession/obj/
+
+# IDE / editor
+.idea/
+.vscode/
+*.swp
+*.swo
+*.user
+*.suo
+.vs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# mise
+.mise.toml.local
+
+# Logs
+*.log
